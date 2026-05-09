@@ -1,0 +1,15 @@
+type           3 Zr W O
+version        4
+zbl            2.5        # 增加到 2.5 以配合 typewise 使用
+use_typewise_cutoff_zbl 0.7 # 强烈建议开启，确保不影响平衡位置
+cutoff         6 5
+n_max          10 8
+basis_size     12 12
+l_max          4 2 0
+neuron         40
+lambda_e       1.0        # 恢复到默认值 1.0，视情况再调
+lambda_f       1.0        # 恢复到默认值 1.0，或设为 2.0 以提高稳定性
+lambda_v       0.1        # 先用默认值，若计算热膨胀/应力不准再提高
+batch          2000
+population     50
+generation     100000
